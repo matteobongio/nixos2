@@ -67,15 +67,25 @@
     programs.hyprlock.enable = true;
 
     services.thermald.enable = true;
-    services.auto-cpufreq.enable = true;
-    services.auto-cpufreq.settings = {
-      battery = {
-        governor = "powersave";
-        turbo = "never";
+    services.tlp = {
+      enable = true;
+      settings = {
+        # Optional helps save long term battery health
+        START_CHARGE_THRESH_BAT0 = 40; # 40 and below it starts to charge
+        STOP_CHARGE_THRESH_BAT0 = 80; # 80 and above it stops charging
       };
-      charger = {
-        governor = "performance";
-        turbo = "auto";
+    };
+    services.auto-cpufreq = {
+      enable = false;
+      settings = {
+        battery = {
+          governor = "powersave";
+          turbo = "never";
+        };
+        charger = {
+          governor = "performance";
+          turbo = "auto";
+        };
       };
     };
 
