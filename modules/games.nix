@@ -12,6 +12,7 @@
       #lutris
       heroic
       pkgs-unstable.eden
+      cemu
       # melonds
       # gzdoom
       # wine
