@@ -31,7 +31,7 @@
       kdePackages.kompare
       krusader
 
-      pcloud
+      # pcloud
       pomodoro-gtk
       #distrobox
       signal-desktop
