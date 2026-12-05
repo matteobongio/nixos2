@@ -53,7 +53,7 @@
 
     environment.systemPackages = with pkgs; [
       hyprpolkitagent
-      libsForQt5.qt5.qtwayland
+      qt5.qtwayland
       kdePackages.qtwayland
       waybar
       pkgs-unstable.waypaper
@@ -81,7 +81,7 @@
       kdePackages.breeze-gtk
       qt6Packages.qt6ct
       libsForQt5.qt5ct
-      libsForQt5.qt5.qtwayland
+      qt5.qtwayland
       kdePackages.qtwayland
       themechanger
       nwg-look
