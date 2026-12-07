@@ -44,7 +44,6 @@
     system.nixos.tags = ["framework"];
     boot.loader.systemd-boot.enable = true;
     boot.loader.efi.canTouchEfiVariables = true;
-    boot.initrd.systemd.enable = true;
     powerManagement.enable = true;
 
     boot.kernelPackages = pkgs.linuxPackages_latest;
